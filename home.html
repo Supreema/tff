@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freelancing</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="work.css">
+</head>
+<body>
+  <div class="nav">
+    <div class="nav-bar">
+      <a href="home.html"><h3>Freelancing</h3></a>
+      <a href="#">Find talent</a>
+      <a href="#">Find work</a>
+      <a href="profile.html">Build Profile for Freelancing</a>
+      <a href="post.html">Post a Job</a>
+    </div>
+    <div>
+      <a href="login.html">Log in</a>
+      <a href="client.html" class="signup">Sign up</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Find Work. Build Your Dream.</h1>
+      <div class="search">
+        <div class="tabs">
+          <button>Find talent</button>
+          <button onclick="document.getElementByClass('cards').scrollIntoView({behavior: 'smooth'})">Browse jobs</button>
+        </div>
+        <div class="search-bar">
+          <input type="text" placeholder="Search by skills or keywords">
+          <button>Search</button>
+          <ul>
+            <li><a href="web.html">Web Development</a></li>
+            <li><a href="graphic.html">Graphics & Design</a></li>
+            <li><a href="digital.html">Digital Marketing</a></li>
+            <li><a href="writing.html">Writing & Translation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <img src="pic/freelance.jpg" alt="Freelancer">
+  </div>
+  <div class="cards">
+    <div class="card"><a href="web.html">Web Development</a></div>
+    <div class="card"><a href="graphic.html">Graphics & Design</a></div>
+    <div class="card"><a href="digital.html">Digital Marketing</a></div>
+    <div class="card"><a href="writing.html">Writing & Translation</a></div>
+  </div>
+  <footer>
+    <p>&copy; 2025 Freelance Hub. All Rights Reserved.</p>
+  </footer>
+  <script src="home.js"></script>
+</body>
+</html>

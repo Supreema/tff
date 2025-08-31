@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="nav-bar">
+            <a href="home.html"><h3>Freelancing</h3></a>
+            <a href="#">Find talent</a>
+            <a href="">Find work</a>
+            <a href="profile.html">Build Profile for Freelancing</a>
+            <a href="post.html">Post a Job</a>
+        </div>
+        <div>
+            <a href="login.html">Log in</a>
+            <a href="client.html" class="signup">Sign up</a>
+        </div>
+    </div>
+    <div class="form">
+        <div class="log">
+            <h1>Sign Up</h1>
+        </div>
+        <div class="boxes">
+            <label for="first-name" class="user">First name</label>
+            <input type="text" placeholder="first-name" class="name">
+            <label for="lastname" class="user">Last name</label>
+            <input type="text" placeholder="lastname" class="name">
+            <label for="email" class="user">Email</label>
+            <input type="email" placeholder="Email" class="name">
+            <label for="password" class="user">Password</label>
+            <input type="password" placeholder="Password (8 or more characters)" class="name">
+            <label for="password" class="user">Confirm Password</label>
+            <input type="password" placeholder="Confirm Password" class="name">
+            <label for="country" class="user">Country</label>
+            <select id="country" name="country">
+                <option value="Nepal" selected>Nepal</option>
+                <option value="India">India</option>
+                <option value="China">China</option>
+                <option value="Bhutan">Bhutan</option>
+                <option value="Bhutan">USA</option>
+                <option value="Bhutan">UK</option>
+            </select>
+        </div>
+        <div class="forget">
+            <div class="remembers">
+                <div class="rem">
+                    <input type="checkbox" name="btn" id="btn">
+                    <label for="checkbox">Remember me</label>
+                </div>
+                <div class="mem">
+                    <input type="checkbox" name="btn" id="btn">
+                    <label for="checkbox">Send me helpful emails to find rewarding work and job leads.</label>
+                </div>
+            </div>
+        </div>
+        <div class="sign">
+            <button class="login">Sign up</button>
+            <div class="signed">
+                <p class="acc">Already have an account?</p>
+                <a href="login.html" class="up">Login</a>
+            </div>
+        </div>
+    </div>
+    <script src="signup.js"></script>
+</body>
+</html>

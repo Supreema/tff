@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post a Job</title>
+  <link rel="stylesheet" href="post.css">
+  <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+  <div class="nav">
+        <div class="nav-bar">
+            <a href="home.html"><h3>Freelancing</h3></a>
+            <a href="#">Find talent</a>
+            <a href="">Find work</a>
+            <a href="profile.html">Build Profile for Freelancing</a>
+            <a href="post.html">Post a Job</a>
+        </div>
+        <div>
+            <a href="login.html">Log in</a>
+            <a href="client.html" class="signup">Sign up</a>
+        </div>
+    </div>
+  <form class="job-form">
+    <h2>Post a Job</h2>
+
+    <label for="title">Job Title</label>
+    <input type="text" id="title" name="title" placeholder="Enter job title" required>
+
+    <label for="description">Job Description</label>
+    <input type="text" id="description" name="description" rows="4" placeholder="Describe the job" required>
+
+    <label for="skills">Required Skills</label>
+    <input type="text" id="skills" name="skills" placeholder="e.g., HTML, CSS, JavaScript" required>
+
+    <label for="budget">Budget ($)</label>
+    <input type="number" id="budget" name="budget" placeholder="Enter budget" required>
+
+    <label for="deadline">Deadline</label>
+    <input type="date" id="deadline" name="deadline" required>
+
+    <button type="submit">Post Job</button>
+  </form>
+  <script src="post.js"></script>
+</body>
+</html>

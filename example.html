@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smooth Scroll Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    section {
+      padding: 100px;
+      height: 100vh; /* Just for demo */
+    }
+    #find-work {
+      background: lightblue;
+    }
+    #work-description {
+      background: lightgreen;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+      background: #0077ff;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <section id="find-work">
+    <h1>Find Work</h1>
+    <p>Click the button below to view the work description at the bottom of the page.</p>
+    <button onclick="document.getElementById('work-description').scrollIntoView({behavior: 'smooth'})">
+      Go to Description
+    </button>
+  </section>
+
+  <section id="work-description">
+    <h2>Work Description</h2>
+    <p>
+      This is the detailed work description. It is placed at the bottom of the page,
+      but clicking the button will bring you here smoothly.
+    </p>
+  </section>
+
+</body>
+</html>

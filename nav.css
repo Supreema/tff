@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 30px;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0px;
+    background-color: white;
+    border-bottom: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgba(0, 0, 0, 0.15);
+}
+.nav a{
+    text-decoration:none;
+    margin:0 10px;
+}
+h3{
+    display: inline-block;
+    margin-right: 20px;
+    color: #9b77c7;
+}
+.signup{
+    background-color:#056dff;
+    color: white;
+    padding: 10px;
+    border-radius:5px;
+}
